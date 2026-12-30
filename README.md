@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="preview" width="100%" alt="Azam Ali, Aspiring SOC Analyst">
+<img src="banner.svg" width="100%" alt="Azam Ali, Aspiring SOC Analyst">
 
 <br><br>
 
