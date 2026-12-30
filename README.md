@@ -1,27 +1,48 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Azam%20Ali&fontColor=ffffff&fontSize=48)
+<div align="center">
 
-## 👋 Aspiring SOC Analyst | Cybersecurity Student
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0f2027,100:00b4d8&height=220&section=header&text=AZAM%20ALI&fontSize=60&fontColor=ffffff&desc=Cybersecurity%20%7C%20SOC%20%7C%20AI%20Security&descAlignY=60)
 
-I build hands-on security projects in my home lab, with a focus on **detection, log analysis and AI security**.
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00B4D8&center=true&vCenter=true&width=600&lines=Aspiring+SOC+Analyst;Detecting+Attacks+in+My+Home+Lab;Python+%7C+Linux+%7C+Networking;Learning+AI+Security)
 
-## 🛡️ Focus Areas
-| Area | What I'm working on |
-|---|---|
-| 🔎 SOC & Blue Team | Log analysis, alert triage, threat detection (learning) |
-| 🌐 Network Security | Traffic and attack monitoring |
-| 🐍 Automation | Python and Bash scripting |
-| 🤖 AI Security | Prompt injection detection |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azam-ali-21a43b267)
 
-## 🧰 Tools & Lab
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Parrot](https://img.shields.io/badge/Parrot_OS-15E0ED?style=for-the-badge&logo=parrotsecurity&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Metasploitable](https://img.shields.io/badge/Metasploitable2-B22222?style=for-the-badge&logo=metasploit&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+</div>
 
-## 🚀 Projects
-- 🚨 [SSH Brute Force Detector](https://github.com/AzamALi34/ssh-bruteforce-detector): real-time alerts, tested on a live OpenSSH server
-- 🤖 [Prompt Injection Detector](https://github.com/AzamALi34/prompt-injection-detector): rule-based risk scoring
-- 🖥️ [Home Lab](https://github.com/AzamALi34/home-lab): my virtual security lab
+---
+
+## 💻 whoami
+    name    : Azam Ali
+    role    : Aspiring SOC Analyst
+    focus   : Threat Detection | Log Analysis | AI Security
+    method  : Build → Attack (own lab) → Detect → Document
+
+## 🧰 Arsenal
+<div align="center">
+
+![skills](https://skillicons.dev/icons?i=kali,ubuntu,linux,python,bash,git,github)
+
+![Parrot](https://img.shields.io/badge/Parrot_OS-15E0ED?style=flat-square&logo=parrotsecurity&logoColor=black)
+![Metasploitable](https://img.shields.io/badge/Metasploitable2-B22222?style=flat-square&logo=metasploit&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+
+</div>
+
+## 🚀 Featured Projects
+| Project | What it does | Status |
+|---|---|---|
+| 🚨 [SSH Brute Force Detector](https://github.com/AzamALi34/ssh-bruteforce-detector) | Real-time attack alerts from SSH logs | ✅ Lab tested |
+| 🤖 [Prompt Injection Detector](https://github.com/AzamALi34/prompt-injection-detector) | Scores risky AI prompts | ✅ Working |
+| 🖥️ [Home Lab](https://github.com/AzamALi34/home-lab) | My virtual security lab | 🔧 Growing |
+
+## 🗺️ SOC Roadmap
+- [x] SSH brute force detection
+- [ ] Linux log analysis
+- [ ] Wireshark traffic investigation
+- [ ] Wazuh SIEM lab
+- [ ] Incident response report
+
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,100:000000&height=120&section=footer)
+
+</div>
